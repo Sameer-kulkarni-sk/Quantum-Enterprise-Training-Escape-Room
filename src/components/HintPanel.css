@@ -1,0 +1,118 @@
+.hint-panel {
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.hint-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #ffc107;
+}
+
+.hint-title {
+    margin: 0;
+    color: #333;
+    font-size: 1.2rem;
+}
+
+.hint-button {
+    background: #ffc107;
+    color: #333;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.hint-button:hover:not(:disabled) {
+    background: #ffb300;
+}
+
+.hint-button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    color: #666;
+}
+
+.hint-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.hint-empty {
+    color: #666;
+    text-align: center;
+    padding: 2rem 1rem;
+    line-height: 1.8;
+}
+
+.hint-cost {
+    color: #f57c00;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.hint-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+    background: #fff8e1;
+    border-radius: 6px;
+    border-left: 4px solid #ffc107;
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.hint-number {
+    font-weight: 700;
+    color: #f57c00;
+    font-size: 0.9rem;
+}
+
+.hint-text {
+    color: #555;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.hint-exhausted {
+    padding: 1.5rem;
+    background: #e3f2fd;
+    border-radius: 6px;
+    border-left: 4px solid #2196f3;
+    text-align: center;
+}
+
+.hint-exhausted p {
+    margin: 0.5rem 0;
+    color: #1976d2;
+}
+
+.hint-encouragement {
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #1565c0;
+}
